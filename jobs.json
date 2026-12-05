@@ -1,149 +1,149 @@
 {
- "generado": "2026-12-05T00:34:48.986Z",
+ "generado": "2026-12-05T15:08:00.696Z",
  "runs": [
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:17.917Z",
+   "inicio": "2026-12-05T15:07:21.300Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 926
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 2623
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:20.044Z",
+   "inicio": "2026-12-05T15:07:25.123Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 322
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1684
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:21.568Z",
+   "inicio": "2026-12-05T15:07:28.007Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 525
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1164
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:23.294Z",
+   "inicio": "2026-12-05T15:07:30.372Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 643
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1256
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:25.138Z",
+   "inicio": "2026-12-05T15:07:32.827Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 573
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1184
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:26.912Z",
+   "inicio": "2026-12-05T15:07:35.212Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 473
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1148
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:28.586Z",
+   "inicio": "2026-12-05T15:07:37.560Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 604
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1389
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:30.390Z",
+   "inicio": "2026-12-05T15:07:40.149Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 696
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 991
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:32.286Z",
+   "inicio": "2026-12-05T15:07:42.340Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 1023
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1008
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:34.510Z",
+   "inicio": "2026-12-05T15:07:44.548Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 849
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1557
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:36.560Z",
+   "inicio": "2026-12-05T15:07:47.305Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 863
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1596
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:38.623Z",
+   "inicio": "2026-12-05T15:07:50.099Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 873
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 1759
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:40.695Z",
+   "inicio": "2026-12-05T15:07:53.059Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 1081
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 758
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:42.976Z",
+   "inicio": "2026-12-05T15:07:55.017Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 626
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 673
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:44.801Z",
+   "inicio": "2026-12-05T15:07:56.890Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 670
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 677
   },
   {
    "fuente": "careerjet:undefined",
-   "inicio": "2026-12-05T00:34:46.670Z",
+   "inicio": "2026-12-05T15:07:58.767Z",
    "obtenidos": 0,
    "chile": 0,
    "errores": 1,
-   "error": "403 {\"error\":\"Unauthorized access from IP 172.172.153.32\",\"type\":\"ERROR\"}",
-   "ms": 1115
+   "error": "403 {\"error\":\"Unauthorized access from IP 52.226.124.23\",\"type\":\"ERROR\"}",
+   "ms": 729
   }
  ],
  "sources": {},
